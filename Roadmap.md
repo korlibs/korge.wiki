@@ -15,8 +15,14 @@ It should also help us to discuss the content of next releases and where we want
 
 ### Korge
 - [x] Move Korge to own namespace `org.korge` in Maven Central
-- [ ] Update Korlibs to Gradle 9
+- [ ] Update Korge to Gradle 9
 - [ ] Split ´korge-gradle-plugins` into own repo
+
+[...]
+
+### Korge-gradle-plugins
+
+- [ ] Disable kproject plugin and get korge-gradle-plugin working in a game project
 
 [...]
 
