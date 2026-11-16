@@ -1,14 +1,16 @@
 # Version information
 
+For releasing an official version or Korlibs or Korge we need to change the version string to the specific version.
+When pushing that change to the main branch the release will be done automatically and pushed to maven central.
+Keep the version numbers below (e.g. `7.0.0-`) aligned with the latest git tag (usually the next official release).
+
 ## Korlibs
 
-The verion in `gradle/libs.version.toml` stays always on the latest snapshot release, e.g.
-
 ``` toml
-korlibs = "7.0.0-SNAPSHOT"
+korlibs = "7.0.0-alpha1"
 ```
 
-Keep the version number aligned with the latest git tag (next official/draft release).
+Change after releasing an official version the `korlibs` and `korge` releases back to snapshot.
 
 ## Korge
 
@@ -16,13 +18,14 @@ The versions in `gradle/libs.version.toml` for the next release looks like the f
 
 ``` toml
 korlibs = "7.0.0-alpha1"
-korge= "7.0.0-SNAPSHOT"
+korge= "7.0.0-alpha1"
 ```
 
-Change after releasing an official version the `korlibs` release back to snapshot.
+Change after releasing an official version the `korlibs` and `korge` releases back to snapshot.
 
 # Releasing
 
-- Push a tag with the version to git --> like: v7.0.0-alpha1
-- First release korlibs
-- Then release korge
+- Change version string in toml files
+- First release korlibs, then release korge
+- Push a tag with the version to git in either repo --> like: v7.0.0-alpha1
+- Change the version string back to snapshot
